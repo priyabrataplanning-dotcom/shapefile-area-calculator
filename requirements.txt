@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+geopandas>=1.0
+pandas>=2.0
+openpyxl>=3.1
+pyogrio>=0.7
+gunicorn>=21.2

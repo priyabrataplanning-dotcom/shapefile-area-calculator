@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: shapefile-area-calculator
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --workers 1 --threads 4 --timeout 180 app:app
+    plan: free
